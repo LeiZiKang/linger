@@ -385,6 +385,8 @@ function setLanguage() {
     if (typeof val === 'string') el.setAttribute('aria-label', val);
   });
   $('#language').setAttribute('aria-checked', String(language === 'zh'));
+  const cadence = $('#ship-cadence');
+  if (cadence && cadence.dataset[language]) cadence.textContent = cadence.dataset[language];
   applySaleCopy();
   updateSaleCountdown();
   renderBento();

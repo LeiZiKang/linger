@@ -308,6 +308,37 @@ html[lang="zh-CN"] h2{letter-spacing:-.01em}
 #pricing-list li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:10px}
 .pricing-actions{position:relative;display:flex;gap:12px;flex-wrap:wrap}
 .pricing-note{position:relative;margin:16px 0 0;font-size:12.5px;color:var(--faint)}
+.ship-cadence{
+  display:table;margin:22px auto 0;padding:7px 14px;border-radius:999px;
+  font-size:13px;color:var(--muted);background:var(--surface);border:1px solid var(--border);
+  transition:color .18s,border-color .18s;
+}
+.ship-cadence::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:#35d07f;box-shadow:0 0 8px #35d07f;vertical-align:1px}
+.ship-cadence:hover{color:#fff;border-color:var(--border-strong)}
+.ship-cadence:empty{display:none}
+
+/* Releases page */
+.rel-hero{display:flex;align-items:center;gap:18px}
+.rel-hero h1{margin:0 0 6px}
+.rel-icon{border-radius:13px;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.rel-card{margin:0 0 40px;padding:26px 26px 18px;border-radius:20px;background:var(--surface);border:1px solid var(--border)}
+.rel-count{margin:0;display:flex;align-items:baseline;gap:10px;color:var(--muted);font-size:15px}
+.rel-count strong{font-size:56px;line-height:1;font-weight:700;letter-spacing:-.04em;color:var(--text);font-variant-numeric:tabular-nums}
+.rel-sub{margin:8px 0 0;font-size:13px;color:var(--faint)}
+.rel-chart-label{margin:22px 0 6px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.rel-chart{display:block;width:100%;height:auto}
+.rel-chart .line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
+.rel-chart circle{fill:var(--accent);stroke:var(--bg);stroke-width:1.5}
+.rel-chart .grid{stroke:rgba(255,255,255,.07);stroke-width:1}
+.rel-chart text{fill:var(--faint);font-size:10px}
+.rel-item{margin:0 0 18px;padding:22px 24px;border-radius:18px;background:var(--surface);border:1px solid var(--border)}
+.rel-item header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.rel-item h2{margin:0;font-size:20px;letter-spacing:-.02em}
+.rel-item time{padding:3px 10px;border-radius:999px;font-size:12px;color:var(--muted);background:rgba(255,255,255,.06)}
+.rel-item h3{margin:14px 0 6px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.rel-item ul{margin:0;padding-left:20px}
+.rel-item li{margin-bottom:7px;font-size:14.5px;line-height:1.68;color:var(--muted)}
+.rel-item code{font-size:.9em;padding:1px 6px;border-radius:5px;background:rgba(255,255,255,.08);color:var(--text)}
 
 /* FAQ */
 .faq{max-width:760px}
