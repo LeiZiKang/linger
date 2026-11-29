@@ -18,6 +18,12 @@ const COPY = {
     download: 'Download 14-Day Free Trial',
     mobile: 'Download on Mac',
     heroBuy: 'Buy Pro — $4.99',
+    heroBuySale: 'Buy Pro — $2.99 (40% OFF)',
+    saleLabel: 'Black Friday',
+    salePlan: 'Pro Lifetime',
+    saleBadge: '40% OFF',
+    saleEndsIn: 'Ends in',
+    saleCta: 'Get the deal →',
     requirements: 'macOS 14 or later · Apple silicon & Intel · One-time purchase, no subscription',
     sceneWarm: 'Album Aurora',
     sceneCool: 'Deep Sea Mood',
@@ -69,8 +75,10 @@ const COPY = {
     pricingTitle: 'Pay once. Keep it forever.',
     pricingSub: 'Start with a full-featured 14-day free trial. No credit card required to download.',
     pricingBadge: 'Lifetime License',
+    pricingBadgeSale: 'Black Friday · 40% OFF',
     pricingName: 'Linger Pro',
     pricingPrice: '$4.99',
+    pricingPriceSale: '$2.99',
     pricingOnce: 'USD · one-time',
     pricingItems: [
       'Full-featured 14-day free trial',
@@ -81,6 +89,7 @@ const COPY = {
       '14-day instant self-service refund'
     ],
     buyPro: 'Buy Linger Pro — $4.99',
+    buyProSale: 'Get Black Friday Deal — $2.99',
     tryFree: 'Download 14-Day Trial',
     pricingNote: 'Secure checkout powered by Stripe (Card & Apple Pay). Instant license key delivery.',
     faqLabel: 'FAQ',
@@ -130,6 +139,12 @@ const COPY = {
     download: '免费试用 14 天',
     mobile: '请在 Mac 上下载',
     heroBuy: '一次性买断 — $4.99',
+    heroBuySale: '黑五特惠 — $2.99（6 折）',
+    saleLabel: '黑五特惠',
+    salePlan: 'Pro 永久买断',
+    saleBadge: '限时 6 折',
+    saleEndsIn: '距结束',
+    saleCta: '立即入手 →',
     requirements: '需要 macOS 14 或更高版本 · 支持 Apple 芯片与 Intel · 一次买断，无订阅',
     sceneWarm: '封面流光',
     sceneCool: '深海微光',
@@ -181,8 +196,10 @@ const COPY = {
     pricingTitle: '一次买断，没有订阅。',
     pricingSub: '先完整免费试用 14 天，下载无需绑定银行卡。',
     pricingBadge: '终身许可',
+    pricingBadgeSale: '黑五特惠 · 限时 6 折',
     pricingName: 'Linger Pro',
     pricingPrice: '$4.99',
+    pricingPriceSale: '$2.99',
     pricingOnce: '美元 · 一次性买断',
     pricingItems: [
       '14 天全功能免费试用',
@@ -193,6 +210,7 @@ const COPY = {
       '14 天全自动自助退款保障'
     ],
     buyPro: '购买 Linger Pro — $4.99',
+    buyProSale: '黑五特惠入手 — $2.99',
     tryFree: '下载 14 天免费试用',
     pricingNote: '由 Stripe 安全收款（支持银行卡与 Apple Pay）。付款后立即获得激活码。',
     faqLabel: '常见问题',
@@ -303,6 +321,55 @@ function updateShowcase() {
   });
 }
 
+const SALE_ENDS_AT = Date.parse('2026-12-06T23:59:59-05:00');
+let saleTimer = 0;
+function isSaleActive() {
+  return Date.now() < SALE_ENDS_AT;
+}
+function applySaleCopy() {
+  const active = isSaleActive();
+  const banner = $('#sale-banner');
+  if (banner) banner.hidden = !active;
+  const orig = $('#pricing-original');
+  if (orig) orig.hidden = !active;
+  const map = {
+    heroBuy: active ? 'heroBuySale' : 'heroBuy',
+    pricingBadge: active ? 'pricingBadgeSale' : 'pricingBadge',
+    pricingPrice: active ? 'pricingPriceSale' : 'pricingPrice',
+    buyPro: active ? 'buyProSale' : 'buyPro'
+  };
+  Object.entries(map).forEach(([key, target]) => {
+    document.querySelectorAll(`[data-i18n="${key}"]`).forEach(el => {
+      el.textContent = t(target);
+    });
+  });
+}
+function updateSaleCountdown() {
+  const remaining = SALE_ENDS_AT - Date.now();
+  if (remaining <= 0) {
+    if (saleTimer) { clearInterval(saleTimer); saleTimer = 0; }
+    applySaleCopy();
+    return;
+  }
+  const el = $('#sale-countdown');
+  if (!el) return;
+  const totalSec = Math.floor(remaining / 1000);
+  const d = Math.floor(totalSec / 86400);
+  const h = Math.floor((totalSec % 86400) / 3600);
+  const m = Math.floor((totalSec % 3600) / 60);
+  const s = totalSec % 60;
+  const pad = n => String(n).padStart(2, '0');
+  const units = language === 'zh'
+    ? [`${d}天`, `${pad(h)}时`, `${pad(m)}分`, `${pad(s)}秒`]
+    : [`${d}d`, `${pad(h)}h`, `${pad(m)}m`, `${pad(s)}s`];
+  el.replaceChildren(...units.map(u => {
+    const span = document.createElement('span');
+    span.className = 'sale-unit';
+    span.textContent = u;
+    return span;
+  }));
+}
+
 function setLanguage() {
   document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en';
   document.title = t('pageTitle');
@@ -318,6 +385,8 @@ function setLanguage() {
     if (typeof val === 'string') el.setAttribute('aria-label', val);
   });
   $('#language').setAttribute('aria-checked', String(language === 'zh'));
+  applySaleCopy();
+  updateSaleCountdown();
   renderBento();
   list('#player-list', t('players'));
   list('#pricing-list', t('pricingItems'));
@@ -418,6 +487,7 @@ mobileLayout.addEventListener('change', updateDownloads);
 window.addEventListener('resize', () => drawAurora(activeTime));
 updateDownloads();
 setLanguage();
+if (isSaleActive()) saleTimer = setInterval(updateSaleCountdown, 1000);
 initGL();
 drawAurora(0);
 schedule();

@@ -17,6 +17,7 @@
 - **Trial & Pricing**:
   - **Free Trial**: 14-day full-featured trial (no account, no credit card, no feature watermarks)
   - **Paid License**: **$4.99 USD one-time purchase** (Linger Pro lifetime license)
+  - **Limited-Time Offer**: **Black Friday 2026, $2.99 USD (40% off)** until **December 6, 2026, 23:59 EST**. The discount is applied automatically at checkout (`https://linger-api.levicraft.app/buy`), no promo code needed; the regular $4.99 price applies afterward.
   - **Device Limit**: Up to **3 Macs** simultaneously per license key (self-service deactivation to move between Macs)
   - **Updates**: Free updates included; popup-free silent background updates with an in-app "What's new" changelog viewer
   - **Refund Policy**: **14-day no-questions-asked instant self-service full refund** at `https://linger-api.levicraft.app/refund`
