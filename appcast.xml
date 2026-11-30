@@ -9,25 +9,25 @@
             <sparkle:version>117</sparkle:version>
             <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/LeiZiKang/linger/releases/download/v1.0.4/Linger-1.0.4.dmg" length="4068518" type="application/octet-stream" sparkle:edSignature="z5cS3xCUiJ9Z+uzer+uLXI9n8i6YX7WuFkmfEvk13AebJK/IKiu+/UTnrRw+PEuxJ97p3QaSEd9TtAQ/lx/WDw=="/>
+            <enclosure url="https://linger-api.levicraft.app/download/1.0.4?src=update" length="4068518" type="application/octet-stream" sparkle:edSignature="z5cS3xCUiJ9Z+uzer+uLXI9n8i6YX7WuFkmfEvk13AebJK/IKiu+/UTnrRw+PEuxJ97p3QaSEd9TtAQ/lx/WDw=="/>
         </item>
         <item>
             <title>1.0.3</title>
             <pubDate>Sun, 29 Nov 2026 14:51:19 -0500</pubDate>
-            <link>https://linger-lyrics.pages.dev/</link>
+            <link>https://linger.levicraft.app/</link>
             <sparkle:version>112</sparkle:version>
             <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/LeiZiKang/linger/releases/download/v1.0.3/Linger-1.0.3.dmg" length="4053611" type="application/octet-stream" sparkle:edSignature="goKEjwJmcCspmPjJR858286zi9ry7xJx6/LaPB7aXAxoNq71DnAUup+z78I5TloxV0bBXbOsevEbVJnip7c9CQ=="/>
+            <enclosure url="https://linger-api.levicraft.app/download/1.0.3?src=update" length="4053611" type="application/octet-stream" sparkle:edSignature="goKEjwJmcCspmPjJR858286zi9ry7xJx6/LaPB7aXAxoNq71DnAUup+z78I5TloxV0bBXbOsevEbVJnip7c9CQ=="/>
         </item>
         <item>
             <title>1.0.2</title>
             <pubDate>Thu, 26 Nov 2026 16:13:06 -0500</pubDate>
-            <link>https://linger-lyrics.pages.dev/</link>
+            <link>https://linger.levicraft.app/</link>
             <sparkle:version>105</sparkle:version>
             <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/LeiZiKang/linger/releases/download/v1.0.2/Linger-1.0.2.dmg" length="3961131" type="application/octet-stream" sparkle:edSignature="1Jbl0YYwolJWxZzco+rVt/mJ+LcTEK+ZSXGtCnzp12bs1XmwMAypEs2FGgMe3ZL5NY+JcafQwSh5I1z5zTAcBA=="/>
+            <enclosure url="https://linger-api.levicraft.app/download/1.0.2?src=update" length="3961131" type="application/octet-stream" sparkle:edSignature="1Jbl0YYwolJWxZzco+rVt/mJ+LcTEK+ZSXGtCnzp12bs1XmwMAypEs2FGgMe3ZL5NY+JcafQwSh5I1z5zTAcBA=="/>
         </item>
     </channel>
 </rss>
