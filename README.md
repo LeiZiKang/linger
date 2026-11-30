@@ -4,7 +4,7 @@
 
 Linger shows lyrics alongside your music on your Mac desktop.
 
-[Website](https://linger.levicraft.app/) · [Download](https://github.com/LeiZiKang/linger/releases/latest/download/Linger.dmg) · [Report an issue](https://github.com/LeiZiKang/linger/issues)
+[Website](https://linger.levicraft.app/) · [Download](https://linger-api.levicraft.app/download) · [Report an issue](https://github.com/LeiZiKang/linger/issues)
 
 ## Requirements and players
 
