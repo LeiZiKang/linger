@@ -3,6 +3,15 @@
     <channel>
         <title>Linger</title>
         <item>
+            <title>1.0.4</title>
+            <pubDate>Mon, 30 Nov 2026 06:09:13 -0500</pubDate>
+            <link>https://linger.levicraft.app/</link>
+            <sparkle:version>117</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LeiZiKang/linger/releases/download/v1.0.4/Linger-1.0.4.dmg" length="4068518" type="application/octet-stream" sparkle:edSignature="z5cS3xCUiJ9Z+uzer+uLXI9n8i6YX7WuFkmfEvk13AebJK/IKiu+/UTnrRw+PEuxJ97p3QaSEd9TtAQ/lx/WDw=="/>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Sun, 29 Nov 2026 14:51:19 -0500</pubDate>
             <link>https://linger-lyrics.pages.dev/</link>
@@ -19,15 +28,6 @@
             <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/LeiZiKang/linger/releases/download/v1.0.2/Linger-1.0.2.dmg" length="3961131" type="application/octet-stream" sparkle:edSignature="1Jbl0YYwolJWxZzco+rVt/mJ+LcTEK+ZSXGtCnzp12bs1XmwMAypEs2FGgMe3ZL5NY+JcafQwSh5I1z5zTAcBA=="/>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Thu, 26 Nov 2026 04:38:37 -0500</pubDate>
-            <link>https://linger-lyrics.pages.dev/</link>
-            <sparkle:version>96</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/LeiZiKang/linger/releases/download/v1.0.1/Linger-1.0.1.dmg" length="3812912" type="application/octet-stream" sparkle:edSignature="VxSwrtgB0D+S3YhOOcxYYhXvoRN51W25ji1YvI14upPghUPAzSKx+bNv7cgZ64RJLac7JLiVfcKmop3WB/4bAw=="/>
         </item>
     </channel>
 </rss>
