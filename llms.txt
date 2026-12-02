@@ -6,6 +6,7 @@
 - Platform: macOS 14.0 (Sonoma) or later
 - Pricing: 14-day full-featured free trial, then $4.99 USD one-time purchase (up to 3 Macs, no subscription, free updates)
 - Limited-time offer: Black Friday 2026, Linger Pro is $2.99 USD (40% off) until December 6, 2026, 23:59 EST; the discount is applied automatically at checkout (https://linger-api.levicraft.app/buy), no code needed. Regular price $4.99 afterward.
+- Feedback (no account needed): https://feedback.levicraft.app/linger
 - Support: support@levicraft.app
 
 ## Documentation & Key Pages
@@ -17,4 +18,4 @@
 - [Instant Self-Service Refund](https://linger-api.levicraft.app/refund): Automated 14-day full refund portal
 - [Privacy Policy](https://linger.levicraft.app/privacy/): Zero-account architecture and opt-out anonymous stats details
 - [Terms of Service](https://linger.levicraft.app/terms/): License scope, 3-Mac activation terms, and refund guarantee
-- [Release Notes](https://github.com/LeiZiKang/linger/releases): Version history and SHA-256 checksums
+- [Release Notes](https://linger.levicraft.app/releases/): Version history and SHA-256 checksums

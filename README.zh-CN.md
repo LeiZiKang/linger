@@ -4,7 +4,7 @@
 
 余音是一款 macOS 桌面歌词工具，让歌词随音乐显示在桌面上。
 
-[官网](https://linger.levicraft.app/) · [下载](https://linger-api.levicraft.app/download) · [问题反馈](https://github.com/LeiZiKang/linger/issues)
+[官网](https://linger.levicraft.app/) · [下载](https://linger-api.levicraft.app/download) · [问题反馈](https://feedback.levicraft.app/linger) · [支持邮箱](mailto:support@levicraft.app)
 
 ## 系统与播放器
 

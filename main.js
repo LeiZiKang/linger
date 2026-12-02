@@ -118,7 +118,8 @@ const COPY = {
     termsLink: 'Terms',
     refundLink: 'Self-Service Refund',
     releases: 'Releases',
-    feedback: 'Support & Issues',
+    feedback: 'Feedback',
+    support: 'Support',
     legal: 'Linger is an independently developed macOS app and is not affiliated with Apple, Spotify, or NetEase Cloud Music. All trademarks belong to their respective owners.'
   },
   zh: {
@@ -239,7 +240,8 @@ const COPY = {
     termsLink: '服务条款',
     refundLink: '自助退款',
     releases: '历史版本',
-    feedback: '支持与反馈',
+    feedback: '反馈',
+    support: '支持邮箱',
     legal: '余音 Linger 是独立开发的 macOS 软件，与 Apple、Spotify、网易云音乐无任何关联，相关商标归各自所有者所有。'
   }
 };
